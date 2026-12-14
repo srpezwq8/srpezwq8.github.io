@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>冠希直播体育在线直播_高清赛事直播平台_体育在线观看</title>
+<meta name="description" content="冠希直播体育在线直播，提供足球、篮球、网球等高清体育赛事在线直播与赛程资讯，多终端观看，稳定流畅，随时畅享精彩体育比赛。">
+<meta name="keywords" content="冠希直播体育在线直播,体育直播,在线直播,高清赛事">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f4c81;
+  --brand-2:#1f7a8c;
+  --accent:#f4a259;
+  --ink:#1d2733;
+  --muted:#5b6b7c;
+  --line:#dbe4ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,76,129,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:92%;max-width:1160px;margin:0 auto}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.5px}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(244,162,89,.22)}
+.nav-links{display:flex;gap:.35rem;align-items:center}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e7f0f8;color:var(--brand);outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 3px rgba(15,76,129,.25)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .75rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#0f4c81 0%,#1f7a8c 60%,#2b8fa3 100%);
+  color:#fff;padding:4rem 0 4.5rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;bottom:-140px;width:380px;height:380px;
+  background:radial-gradient(circle,rgba(244,162,89,.45),transparent 68%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:2.35rem;line-height:1.3;letter-spacing:.5px}
+.hero p.lead{margin-top:1rem;color:#d9e8f2;font-size:1.02rem;max-width:34rem}
+.hero-tags{margin-top:1.4rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.hero-tags span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.3rem .8rem;border-radius:999px;font-size:.85rem}
+.hero-cta{margin-top:1.8rem;display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#3a2404}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 8px 20px rgba(244,162,89,.4);outline:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.15);outline:none}
+.hero-visual img{border-radius:var(--radius);box-shadow:0 20px 50px rgba(0,0,0,.3)}
+
+/* 通用区块 */
+.section{padding:4rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:1.75rem;color:var(--brand);position:relative;padding-left:1rem}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.35rem;bottom:.35rem;width:5px;border-radius:4px;background:var(--accent);
+}
+.section-head p{margin-top:.6rem;color:var(--muted);font-size:.98rem}
+
+/* 赛事卡片 */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(15,76,129,.16)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem}
+.card-body h3{font-size:1.08rem;color:var(--brand);margin-bottom:.4rem}
+.card-body p{font-size:.92rem;color:var(--muted)}
+.badge{
+  display:inline-block;font-size:.75rem;background:#e7f0f8;color:var(--brand);
+  padding:.15rem .6rem;border-radius:999px;margin-bottom:.55rem;font-weight:600;
+}
+
+/* 数据条 */
+.stats{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:2rem 1.5rem}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center}
+.stat b{display:block;font-size:1.9rem;color:var(--brand)}
+.stat span{font-size:.88rem;color:var(--muted)}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  font-size:.9rem;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--brand);color:var(--brand);outline:none}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center}
+
+/* 时间表 */
+.schedule{background:#fff;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+.schedule-row{display:flex;gap:1rem;align-items:center;padding:1rem 1.3rem;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.schedule-row:last-child{border-bottom:0}
+.schedule-row .time{font-weight:700;color:var(--brand);min-width:5.5rem}
+.schedule-row .match{flex:1;min-width:12rem;font-size:.95rem}
+.schedule-row .status{font-size:.8rem;padding:.15rem .6rem;border-radius:999px;background:#e7f0f8;color:var(--brand);white-space:nowrap}
+
+/* 互动区 */
+.interact{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.4rem .9rem;font-size:.88rem;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.act-btn:hover,.act-btn:focus-visible{border-color:var(--brand);color:var(--brand);outline:none}
+.act-btn.liked{background:#fdeede;border-color:var(--accent);color:#b4681a}
+.act-btn.saved{background:#e7f0f8;border-color:var(--brand);color:var(--brand)}
+
+/* FAQ */
+.faq{max-width:52rem;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover,.faq-q:focus-visible{background:#f4f7fb;outline:none}
+.faq-q .arrow{color:var(--brand);transition:transform .25s}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:18rem;padding:0 1.2rem 1.1rem}
+.faq-a p{color:var(--muted);font-size:.94rem}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,32,48,.55);display:none;align-items:center;justify-content:center;
+  z-index:100;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);padding:1.8rem;max-width:28rem;width:100%;
+  box-shadow:0 30px 60px rgba(0,0,0,.3);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{color:var(--brand);margin-bottom:.6rem}
+.modal p{color:var(--muted);font-size:.94rem;margin-bottom:1rem}
+.modal input{width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;margin-bottom:.9rem}
+.modal input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,76,129,.15)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.modal-actions .btn{padding:.5rem 1.1rem;font-size:.9rem}
+.btn-plain{background:#eef3f8;color:var(--muted);border:1px solid var(--line)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* 页脚 */
+footer{background:#0e2033;color:#c3d3e2;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer p{font-size:.9rem;line-height:1.9}
+footer ul{list-style:none}
+footer ul li{margin-bottom:.5rem}
+footer a:hover{color:var(--accent)}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;text-align:center;color:#8ba3b8}
+
+/* 回到顶部 */
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;
+  display:none;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(15,76,129,.4);z-index:80;
+}
+#backTop.show{display:flex}
+#backTop:hover{background:var(--brand-2)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero h1{font-size:1.95rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;padding:.6rem;gap:.2rem;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 12px 24px rgba(15,76,129,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem 1rem;border-radius:10px}
+  .hero{padding:2.8rem 0 3rem}
+  .hero-grid{grid-template-columns:1fr}
+  .hero h1{font-size:1.65rem}
+  .hero p.lead{font-size:.95rem}
+  .section{padding:2.8rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .section-head h2{font-size:1.4rem}
+  .schedule-row .match{min-width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="dot"></span>冠希直播体育在线直播</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <div class="nav-links" id="navLinks">
+        <a href="#events">热门赛事</a>
+        <a href="#schedule">今日赛程</a>
+        <a href="#features">平台亮点</a>
+        <a href="#interact">互动社区</a>
+        <a href="#faq">常见问题</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>冠希直播体育在线直播 高清赛事随时随地畅看</h1>
+        <p class="lead">冠希直播体育在线直播汇聚足球、篮球、网球等热门项目，提供稳定的体育在线直播信号与详尽的赛程资讯，让每一场精彩比赛都能被清晰看见。</p>
+        <div class="hero-tags">
+          <span>足球直播</span>
+          <span>篮球直播</span>
+          <span>网球直播</span>
+          <span>赛事资讯</span>
+          <span>多终端观看</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#events">看看热门赛事</a>
+          <a class="btn btn-ghost" href="#features">了解观看方式</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=70" alt="体育场馆内观众观看在线体育直播比赛的场景">
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台数据 -->
+  <section class="section" aria-label="平台概览">
+    <div class="container">
+      <div class="stats">
+        <div class="stats-grid">
+          <div class="stat"><b>1200+</b><span>年度赛事场次</span></div>
+          <div class="stat"><b>12</b><span>覆盖运动项目</span></div>
+          <div class="stat"><b>60fps</b><span>高清直播画面</span></div>
+          <div class="stat"><b>24小时</b><span>赛程资讯更新</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门赛事 -->
+  <section class="section" id="events">
+    <div class="container">
+      <div class="section-head">
+        <h2>热门体育在线直播赛事</h2>
+        <p>围绕冠希直播体育在线直播的热门栏目，我们从足球、篮球到网球、综合赛事逐一梳理，点击标签即可快速筛选感兴趣的比赛。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="赛事分类筛选">
+        <button class="chip active" data-filter="all">全部赛事</button>
+        <button class="chip" data-filter="足球">足球</button>
+        <button class="chip" data-filter="篮球">篮球</button>
+        <button class="chip" data-filter="网球">网球</button>
+        <button class="chip" data-filter="综合">综合</button>
+      </div>
+
+      <div class="grid grid-3" id="eventGrid">
+        <article class="card" data-cat="足球">
+          <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=70" alt="足球比赛现场球员拼抢的体育在线直播画面">
+          <div class="card-body">
+            <span class="badge">足球</span>
+            <h3>周末焦点足球对决</h3>
+            <p>两支风格鲜明的球队正面交锋，冠希直播体育在线直播全程呈现攻防转换细节，赛前战术解析与赛后技术统计同步更新。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="篮球">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=70" alt="室内篮球比赛球员上篮的在线体育直播画面">
+          <div class="card-body">
+            <span class="badge">篮球</span>
+            <h3>城市篮球联赛直播</h3>
+            <p>关注内线对抗与外线投射的节奏变化，体育在线直播视角覆盖全场，关键时刻回放一应俱全，方便赛后复盘。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="网球">
+          <img src="https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?auto=format&fit=crop&w=800&q=70" alt="网球场上选手挥拍的网球直播赛事场景">
+          <div class="card-body">
+            <span class="badge">网球</span>
+            <h3>硬地网球巡回赛</h3>
+            <p>底线相持与网前截击交替上演，冠希直播体育在线直播提供多机位视角，帮助观众看清每一次落点与旋转。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="足球">
+          <img src="https://images.unsplash.com/photo-1518604666860-9ed391f76460?auto=format&fit=crop&w=800&q=70" alt="足球场角旗与绿茵场地的足球体育赛事画面">
+          <div class="card-body">
+            <span class="badge">足球</span>
+            <h3>青年梯队足球邀请赛</h3>
+            <p>年轻球员在赛场上展现速度与拼劲，在线直播记录每一次冲刺与传球，赛程资讯每日更新，方便持续关注。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="篮球">
+          <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=800&q=70" alt="篮球场观众席视角的篮球在线直播场景">
+          <div class="card-body">
+            <span class="badge">篮球</span>
+            <h3>女子篮球对抗赛</h3>
+            <p>团队配合与防守轮转是这场比赛的关键词，冠希直播体育在线直播以稳定画面呈现快攻与阵地战的转换节奏。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综合">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70" alt="田径赛道上的综合体育赛事直播画面">
+          <div class="card-body">
+            <span class="badge">综合</span>
+            <h3>综合运动会精选场次</h3>
+            <p>田径与球类项目混合呈现，体育在线直播将各类项目的精彩瞬间串联成完整赛事日，适合喜欢多元运动的观众。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前分类暂无赛事，试试切换到其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 今日赛程 -->
+  <section class="section" id="schedule">
+    <div class="container">
+      <div class="section-head">
+        <h2>今日体育直播赛程</h2>
+        <p>冠希直播体育在线直播按时间顺序整理当日重点场次，开赛前提醒与赛后集锦帮助观众不错过每一段精彩。</p>
+      </div>
+      <div class="schedule">
+        <div class="schedule-row">
+          <span class="time">14:00</span>
+          <span class="match">城市篮球联赛 · 常规赛第三轮</span>
+          <span class="status">待开赛</span>
+        </div>
+        <div class="schedule-row">
+          <span class="time">16:30</span>
+          <span class="match">硬地网球巡回赛 · 半决赛</span>
+          <span class="status">即将开始</span>
+        </div>
+        <div class="schedule-row">
+          <span class="time">19:00</span>
+          <span class="match">周末焦点足球对决 · 主客场次</span>
+          <span class="status">直播中</span>
+        </div>
+        <div class="schedule-row">
+          <span class="time">21:15</span>
+          <span class="match">女子篮球对抗赛 · 焦点战</span>
+          <span class="status">待开赛</span>
+        </div>
+        <div class="schedule-row">
+          <span class="time">22:40</span>
+          <span class="match">青年梯队足球邀请赛 · 决赛</span>
+          <span class="status">待开赛</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台亮点 -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head">
+        <h2>冠希直播体育在线直播的平台亮点</h2>
+        <p>除了直播画面本身，冠希直播体育在线直播更关注观看体验的完整度：清晰度、稳定性与资讯深度缺一不可。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=900&q=70" alt="球场看台观众使用手机观看体育在线直播">
+          <div class="card-body">
+            <h3>高清稳定，多终端同看</h3>
+            <p>冠希直播体育在线直播在手机、平板与桌面端保持一致体验，自适应码率会根据网络状况自动调节清晰度，弱网环境下也能保持画面连贯。直播过程中可随时查看比分与技术统计，不必频繁切换页面。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=70" alt="足球训练场地边教练布置战术的场景">
+          <div class="card-body">
+            <h3>赛前解析与赛后复盘</h3>
+            <p>体育在线直播不只呈现比赛本身，赛前的人员状态、战术倾向与历史交手记录都会被整理成简明资讯，赛后则补充关键回合复盘。观众在看球的同时，也能逐渐理解比赛节奏背后的逻辑。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=900&q=70" alt="骑行运动员在户外场地进行综合体能训练">
+          <div class="card-body">
+            <h3>多项目覆盖，内容常新</h3>
+            <p>从足球、篮球到网球与综合赛事，冠希直播体育在线直播根据赛季周期灵活安排内容，日常有常规赛，周末有焦点战。赛事资讯板块每日更新，帮助观众提前了解开赛时间与看点。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="团队成员共同讨论赛事资讯内容的场景">
+          <div class="card-body">
+            <h3>社区互动，观点碰撞</h3>
+            <p>喜欢同一支球队的观众可以在互动社区交流观赛感受，收藏感兴趣的比赛、为支持的队伍点赞，都是冠希直播体育在线直播日常使用中很自然的一部分。理性的讨论氛围，让体育在线直播更有温度。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动社区 -->
+  <section class="section" id="interact">
+    <div class="container">
+      <div class="section-head">
+        <h2>互动社区与观赛体验</h2>
+        <p>冠希直播体育在线直播鼓励观众留下自己的观赛观点。以下互动按钮都可直接体验前端反馈。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">社区热帖</span>
+            <h3>“周末焦点足球对决”观赛笔记</h3>
+            <p>中场调整之后，客队把阵型前提，边路传中的次数明显增加。看完冠希直播体育在线直播的这场比赛，最大的感受是节奏控制比个人能力更决定结果。这条笔记目前已收到不少同好回应。</p>
+            <div class="interact">
+              <button class="act-btn like-btn" data-count="128">👍 点赞 <span class="num">128</span></button>
+              <button class="act-btn save-btn">⭐ 收藏</button>
+              <button class="act-btn copy-btn">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">观赛讨论</span>
+            <h3>篮球直播里的攻防转换节奏</h3>
+            <p>城市篮球联赛的这场对抗，快攻得分占比很高。通过体育在线直播的多角度画面，可以清楚看到抢断之后的推进路线。欢迎在评论区分享你对球队轮换的看法。</p>
+            <div class="interact">
+              <button class="act-btn like-btn" data-count="86">👍 点赞 <span class="num">86</span></button>
+              <button class="act-btn save-btn">⭐ 收藏</button>
+              <button class="act-btn share-btn">📤 分享提示</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于体育在线直播的常见问题</h2>
+        <p>整理了观众在冠希直播体育在线直播过程中经常提出的疑问，点击问题即可展开查看回答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q">冠希直播体育在线直播支持哪些设备观看？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>页面采用移动端优先的响应式布局，手机、平板与桌面浏览器都可直接访问。不同屏幕宽度下，导航与赛事卡片会自动调整排列方式，保证观看与浏览体验一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">体育在线直播的画面清晰度如何？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>冠希直播体育在线直播以高清画面为基础，并根据当前网络状况自动适配码率。在稳定的网络环境下可以获得更流畅的观看效果，弱网时会优先保证画面连贯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">如何快速找到想看的赛事？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以使用热门赛事区域的分类标签进行筛选，按足球、篮球、网球等类别查看。今日赛程板块则按时间顺序列出当日重点场次，便于安排观看时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">赛程资讯多久更新一次？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>冠希直播体育在线直播的赛程资讯每日更新，焦点赛事会在开赛前补充看点与背景信息，赛后整理关键回合与技术统计，方便观众回顾。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>冠希直播体育在线直播</h4>
+        <p>关注足球、篮球、网球等项目的体育在线直播，提供清晰稳定的赛事画面与每日更新的赛程资讯，让体育爱好者随时找到想看的比赛。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#events">热门赛事</a></li>
+          <li><a href="#schedule">今日赛程</a></li>
+          <li><a href="#features">平台亮点</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注项目</h4>
+        <ul>
+          <li><a href="#events">足球体育在线直播</a></li>
+          <li><a href="#events">篮球体育在线直播</a></li>
+          <li><a href="#events">网球体育在线直播</a></li>
+          <li><a href="#schedule">每日赛事资讯</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 冠希直播体育在线直播 · 体育赛事资讯与在线观看平台</p>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">订阅赛事提醒</h3>
+    <p>留下邮箱，冠希直播体育在线直播将在焦点赛事开赛前提醒你。</p>
+    <input type="email" id="modalEmail" placeholder="请输入邮箱地址">
+    <div class="modal-actions">
+      <button class="btn btn-plain" id="modalClose">稍后再说</button>
+      <button class="btn btn-primary" id="modalSubmit">确认订阅</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"冠希直播体育在线直播",
+  "url":"https://example.com/",
+  "description":"冠希直播体育在线直播提供足球、篮球、网球等高清体育赛事在线直播与赛程资讯。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"冠希直播体育在线直播"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 标签筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#eventGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var visible=0;
+      cards.forEach(function(card){
+        var show=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=show?'':'none';
+        if(show)visible++;
+      });
+      emptyTip.style.display=visible===0?'block':'none';
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var liked=btn.classList.toggle('liked');
+      if(liked){
+        num.textContent=base+1;
+        showToast('已点赞，感谢你的支持');
+      }else{
+        num.textContent=base;
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'✅ 已收藏':'⭐ 收藏';
+      showToast(saved?'已加入收藏，方便下次查看':'已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  // 分享提示
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      showToast('分享功能已就绪，可复制页面地址发送给好友');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open');});
+      if(!isOpen)item.classList.add('open');
+    });
+  });
+
+  // 订阅弹窗
+  var modalMask=document.getElementById('modalMask');
+  var modalClose=document.getElementById('modalClose');
+  var modalSubmit=document.getElementById('modalSubmit');
+  var modalEmail=document.getElementById('modalEmail');
+  document.querySelectorAll('a[href="#schedule"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      if(window.innerWidth<=768){return;}
+      e.preventDefault();
+      modalMask.classList.add('show');
+      setTimeout(function(){modalEmail.focus();},100);
+    });
+  });
+  modalClose.addEventListener('click',function(){modalMask.classList.remove('show');});
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)modalMask.classList.remove('show');});
+  modalSubmit.addEventListener('click',function(){
+    var v=modalEmail.value.trim();
+    if(!v||v.indexOf('@')===-1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    modalMask.classList.remove('show');
+    modalEmail.value='';
+    showToast('订阅成功，赛前会提醒你');
+  });
+
+  // 回到顶部
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
